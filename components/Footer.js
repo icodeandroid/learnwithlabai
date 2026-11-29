@@ -5,21 +5,22 @@ const COLS = [
   {
     title: "Skill Mastery Tracks",
     links: [
-      { l: "n8n Automation", h: "#tracks" },
-      { l: "Make & Zapier", h: "#tracks" },
-      { l: "Agentic AI", h: "#tracks" },
-      { l: "RAG & Vector DBs", h: "#tracks" },
-      { l: "Prompt Engineering", h: "#tracks" },
+      { l: "n8n Automation", h: "/#tracks" },
+      { l: "Make & Zapier", h: "/#tracks" },
+      { l: "Agentic AI", h: "/#tracks" },
+      { l: "RAG & Vector DBs", h: "/#tracks" },
+      { l: "Prompt Engineering", h: "/#tracks" },
     ],
   },
   {
     title: "Sessions",
     links: [
-      { l: "How it works", h: "#how" },
-      { l: "Weekend slots", h: "#slots" },
-      { l: "Why one-to-one", h: "#why" },
-      { l: "FAQ", h: "#faq" },
-      { l: "Request a slot", h: "#connect" },
+      { l: "How it works", h: "/#how" },
+      { l: "Weekend slots", h: "/#slots" },
+      { l: "Why one-to-one", h: "/#why" },
+      { l: "FAQ", h: "/#faq" },
+      { l: "Request a slot", h: "/#connect" },
+      { l: "Insights", h: "/blog" },
     ],
   },
 ];
@@ -30,10 +31,10 @@ export default function Footer() {
       <div className="container-x py-16">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_repeat(2,minmax(0,0.8fr))]">
           <div>
-            <a href="#home" className="inline-block" aria-label="EpochCloudAI home">
+            <a href="/" className="inline-block" aria-label="EpochCloudAI home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="./brand/epochcloudai-logo-dark.svg"
+                src="/brand/epochcloudai-logo-dark.svg"
                 alt="EpochCloudAI"
                 width="296"
                 height="52"

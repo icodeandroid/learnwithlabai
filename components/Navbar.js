@@ -3,12 +3,14 @@
 import { useEffect, useState } from "react";
 import { waLink } from "@/lib/site";
 
+// Section anchors are written as "/#id" so they also work from /blog pages.
 const LINKS = [
-  { href: "#tracks", label: "Skill Tracks" },
-  { href: "#how", label: "How It Works" },
-  { href: "#why", label: "Why 1-on-1" },
-  { href: "#slots", label: "Slots" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/#tracks", label: "Skill Tracks" },
+  { href: "/#how", label: "How It Works" },
+  { href: "/#why", label: "Why 1-on-1" },
+  { href: "/#slots", label: "Slots" },
+  { href: "/blog", label: "Insights" },
+  { href: "/#faq", label: "FAQ" },
 ];
 
 export default function Navbar() {
@@ -37,10 +39,10 @@ export default function Navbar() {
             scrolled ? "glass shadow-soft" : "border border-transparent"
           }`}
         >
-          <a href="#home" className="flex items-center" onClick={() => setOpen(false)} aria-label="EpochCloudAI home">
+          <a href="/" className="flex items-center" onClick={() => setOpen(false)} aria-label="EpochCloudAI home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="./brand/epochcloudai-logo-dark.svg"
+              src="/brand/epochcloudai-logo-dark.svg"
               alt="EpochCloudAI"
               width="228"
               height="40"
