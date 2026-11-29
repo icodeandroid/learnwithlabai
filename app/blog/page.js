@@ -71,8 +71,8 @@ export default function BlogIndexPage() {
             </Reveal>
             <Reveal delay={180}>
               <p className="mt-6 max-w-[62ch] text-[16px] leading-relaxed text-muted">
-                No jargon, no doom, no sales pitch dressed up as analysis. Every number here is
-                sourced and dated, and anything I could not verify, I say so.
+                I teach this for a living, so I read the research anyway. These are my notes,
+                cleaned up.
               </p>
             </Reveal>
 
